@@ -5,10 +5,10 @@
 ## About Polo
 
 - [About Polo](01-about-polo)
-  - [What Polo is](01-about-polo-what-polo-is)
-  - [Architecture](01-about-polo-architecture)
-  - [Security and trust](01-about-polo-security-and-trust)
-  - [Protocols and compatibility](01-about-polo-protocols-and-compatibility)
+  - [What Polo is](01-about-polo-what-polo-is) PD
+  - [Architecture](01-about-polo-architecture) TBD
+  - [Security and trust](01-about-polo-security-and-trust) PD
+  - [Protocols and compatibility](01-about-polo-protocols-and-compatibility) TBD
   - [Decisions and deviations](01-about-polo-decisions-and-deviations)
   - [Provenance](01-about-polo-provenance)
   - [Application compatibility](01-about-polo-application-compatibility)
@@ -16,9 +16,9 @@
 ## Building and Installing
 
 - [Building and Installing](02-building-and-installing)
-  - [Build prerequisites](02-building-and-installing-build-prerequisites)
-  - [Compile Polo](02-building-and-installing-compile-polo)
-  - [Install Polo](02-building-and-installing-install-polo)
+  - [Build prerequisites](02-building-and-installing-build-prerequisites) PD
+  - [Compile Polo](02-building-and-installing-compile-polo) PD
+  - [Install Polo](02-building-and-installing-install-polo)[D
   - [Start a session](02-building-and-installing-start-a-session)
 
 ## Developing Polo

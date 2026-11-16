@@ -119,3 +119,6 @@ What Polo does:
   - transient-for references are cleared when a window is destroyed.
 - **The X server is exempt from resource limits,** because it holds every X client's objects.
   An X client that floods the X server is the X server's problem; Polo's limits apply to our native clients.
+
+
+<img width="200" height="170" alt="file_0000000059bc81fb8617e059e0b8830d" src="https://github.com/user-attachments/assets/335cd78f-cd46-4c0a-ad20-6a4f1b0f51f9" />

@@ -86,6 +86,8 @@ Everything not in these tables (`wl_compositor`, `xdg_wm_base`, `wl_seat`, `wl_o
 
 The global is missing from its registry, as if Polo did not implement it. Polo logs `denied privileged <global> to untrusted client pid N (<exe>)` once per client and global, so a tool that stopped working shows up in the log. A locker that is turned away is logged as `only trusted lockers may lock`.
 
+<img width="200" height="170" alt="file_0000000059bc81fb8617e059e0b8830d" src="https://github.com/user-attachments/assets/335cd78f-cd46-4c0a-ad20-6a4f1b0f51f9" />
+
 ### Test mode
 
 `--test-mode` keeps the old allow-all behaviour so the protocol tests can bind what they test.
@@ -121,4 +123,4 @@ What Polo does:
   An X client that floods the X server is the X server's problem; Polo's limits apply to our native clients.
 
 
-<img width="200" height="170" alt="file_0000000059bc81fb8617e059e0b8830d" src="https://github.com/user-attachments/assets/335cd78f-cd46-4c0a-ad20-6a4f1b0f51f9" />
+

@@ -66,6 +66,8 @@ A program Polo started as trusted keeps its trust only while it is still that pr
 
 The decision is made in Vala (`src/core/trust.vala`, with the file and process checks in `src/policy/trust-rules.vala` and the autostart rules in `src/session/phases.vala`). The C side only asks, through libwayland's global filter (`lib/backend/server.c`), and reads the process details (`lib/backend/client.c`).
 
+<img width="200" height="170" alt="file_0000000059bc81fb8617e059e0b8830d" src="https://github.com/user-attachments/assets/335cd78f-cd46-4c0a-ad20-6a4f1b0f51f9" />
+
 ### Trusted socketpair
 
 Polo can tell which connection belongs to a program it started because the program never connects through the public socket:
@@ -123,8 +125,6 @@ The global is missing from its registry, as if Polo did not implement it. Polo l
 | `denied privileged <global> to pid N: it has code loaded that root does not own` | a program a user's entry started has a user-owned library loaded |
 | `not trusting <entry>: <program> is not a program owned by root` | a system entry, or `locker-command`, runs a program that is not a root-owned file |
 | `denied privileged <global> to pid N: it no longer runs the program Polo started as trusted` | a trusted program turned into a different, user-owned one |
-
-<img width="200" height="170" alt="file_0000000059bc81fb8617e059e0b8830d" src="https://github.com/user-attachments/assets/335cd78f-cd46-4c0a-ad20-6a4f1b0f51f9" />
 
 ### Test mode
 
